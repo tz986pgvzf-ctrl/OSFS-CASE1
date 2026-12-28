@@ -57,15 +57,14 @@ Google Colab is used to inspect measurements_raw.csv, identify errors and correc
 
 Four CSV files and two graphs are generated.
 
-### 5. FAIR Principles
+## 5. FAIR Grid – Research Data Management
 
-**Findable:** Files are organized with clear names and a structured repository.
-
-**Accessible:** Project resources are made available through GitHub.
-
-**Interoperable:** CSV files allow data exchange between different software tools.
-
-**Reusable:** Methods, parameters, documentation and image fingerprints support verification and reproducibility.
+| FAIR Principle | Objective | Application in the Project | Evidence |
+|---|---|---|---|
+| Findable | Make data easy to find. | Files are organized using clear and descriptive names. | Organized GitHub repository and file structure. |
+| Accessible | Make data accessible to authorized users. | Project files are stored in the GitHub repository. | GitHub repository link and access permissions. |
+| Interoperable | Ensure data can be used by different tools. | Measurements are saved in CSV format. | CSV files compatible with Fiji, Python and spreadsheet software. |
+| Reusable | Allow data to be checked and reused. | Methods, parameters and data corrections are documented. | README, analysis parameters, original data and SHA-256 fingerprints. |
 
 ### 6. Results and Evidence
 
